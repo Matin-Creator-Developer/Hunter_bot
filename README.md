@@ -9,10 +9,10 @@ An intelligent, highly optimized Telegram bot designed to monitor global currenc
 * **Architecture:** Multi-threaded watchdog for background price scanning.
 
 ## 🌟 Key Features
-* **Real-Time Scraping:** Fetches live market data overcoming robust anti-bot protections (Cloudflare).
-* **Multi-Currency Support:** Tracks 13+ global currencies including USD, CAD, EUR, JPY, KRW, etc.
+* **Real-Time Scraping:** Fetches live market data overcoming robust anti-bot protections.
+* **Multi-Currency Pairs:** Tracks global currencies (USD, CAD, EUR, JPY, KRW, etc.) and calculates real-time cross-rates (e.g., KRW/USD).
 * **Smart Alert System:** Users can define specific price thresholds (Up, Down, Both) for multiple assets simultaneously.
-* **Unit Localization:** Seamlessly toggles between localized financial units (Toman/Rial) per user preference.
+* **Multi-Language UI:** Automatically detects user language natively via Telegram API with manual override options.
 * **Asynchronous Notifications:** A dedicated background daemon continuously monitors price fluctuations and dispatches instant alerts.
 
 ## 🔒 Status
