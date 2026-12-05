@@ -1,4 +1,8 @@
-# Advanced Multi-Currency & Asset Monitoring Bot 🚀
+<div align="right">
+  <a href="README.fa.md">🇮🇷 نسخه فارسی (Persian)</a>
+</div>
+
+# Advanced Multi-Currency & Asset Monitoring Bot (Hunter Bot) 🚀💵
 
 An intelligent, highly optimized Telegram bot designed to monitor global currency exchange rates and financial assets in real-time. Built with Python, this system utilizes a dual-layer SQLite database for user preference management and concurrent alert processing.
 
@@ -10,10 +14,14 @@ An intelligent, highly optimized Telegram bot designed to monitor global currenc
 
 ## 🌟 Key Features
 * **Real-Time Scraping:** Fetches live market data overcoming robust anti-bot protections.
-* **Multi-Currency Pairs:** Tracks global currencies (USD, CAD, EUR, JPY, KRW, etc.) and calculates real-time cross-rates (e.g., KRW/USD).
-* **Smart Alert System:** Users can define specific price thresholds (Up, Down, Both) for multiple assets simultaneously.
-* **Multi-Language UI:** Automatically detects user language natively via Telegram API with manual override options.
+* **Multi-Currency Support:** Tracks major global currencies (USD, CAD, EUR, GBP, AED, TRY, JPY, KRW, etc.) in Toman and Rial.
+* **Smart Alert System:** Users can define specific price thresholds (Up, Down, or Both) for multiple currencies simultaneously.
+* **Unit Switching:** Allows each user to switch seamlessly between Toman and Rial.
 * **Asynchronous Notifications:** A dedicated background daemon continuously monitors price fluctuations and dispatches instant alerts.
 
-## 🔒 Status
-**Private Repository:** The complete source code is currently private for commercial and security reasons. Academic access can be provided upon official request.
+## 🔒 Security
+For security reasons, the Telegram Bot API token is not stored in the public source code and is managed via environment variables / secrets.
+
+## 👤 Author
+**Matin Mohammadi**  
+Portfolio: [matin-mohammadi.ir](https://matin-mohammadi.ir)
